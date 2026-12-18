@@ -18,4 +18,12 @@ Here you get my currently solved leetcode question🐸
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Harshkumar50/scratch/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0125-valid-palindrome](https://github.com/Harshkumar50/scratch/tree/main/0125-valid-palindrome/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0125-valid-palindrome](https://github.com/Harshkumar50/scratch/tree/main/0125-valid-palindrome/) | Easy |
 <!---LeetCode Topics End-->
